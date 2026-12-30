@@ -1,0 +1,13 @@
+# Logs & temp files
+*.log
+comands .txt
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Optional: uncomment if you don't want to upload the raw TeleTables dataset
+TeleTables/

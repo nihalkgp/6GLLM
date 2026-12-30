@@ -1,0 +1,29 @@
+[
+  {
+    "model": "gemini-3.1-flash-lite",
+    "correct": 34,
+    "total_questions": 100,
+    "answered": 100,
+    "missing": 0,
+    "unparsed": 0,
+    "accuracy_pct": 34.0
+  },
+  {
+    "model": "qwen3.5_9b",
+    "correct": 25,
+    "total_questions": 100,
+    "answered": 100,
+    "missing": 0,
+    "unparsed": 2,
+    "accuracy_pct": 25.0
+  },
+  {
+    "model": "gemma4_12b",
+    "correct": 5,
+    "total_questions": 100,
+    "answered": 100,
+    "missing": 0,
+    "unparsed": 88,
+    "accuracy_pct": 5.0
+  }
+]

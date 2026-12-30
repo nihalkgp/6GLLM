@@ -1,0 +1,2002 @@
+[
+  {
+    "question": "If the encoded sequence for Q_m=4 has 6 'x' placeholders, which Q_m value has a sequence where the number of 'x' placeholders is exactly double that of Q_m=4?",
+    "choices": [
+      "8",
+      "6",
+      "2",
+      "1",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "Q_m=4 has 6 'x' placeholders. Q_m=6 has 12 'x' placeholders (double the count), as each of its 3 segments between 'c' elements contains 4 'x's (3 segments × 4 x's = 12). Q_m=8 has 18 x's, which is triple, not double.",
+    "difficult": true,
+    "table_id": "t_17",
+    "table_title": "Table 5.3.3.2-1: Encoding of 2-bit information",
+    "document_id": "38212-i60",
+    "document_title": "3GPP TS 38.212 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Multiplexing and channel coding (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.212/38212-i60.zip",
+    "question_id": "q_0005",
+    "original_index": 5
+  },
+  {
+    "question": "What is the percentage increase in A-MPR for 64 QAM (Full allocation) at 40MHz compared to QPSK (Full allocation) at the same bandwidth?",
+    "choices": [
+      "25%",
+      "33.3%",
+      "50%",
+      "60%",
+      "75%"
+    ],
+    "answer": 3,
+    "explanation": "The A-MPR for QPSK (Full) at 40MHz is ≤3.5 dB, and for 64 QAM (Full) at 40MHz is ≤5.5 dB. The increase is (5.5 - 3.5) = 2.0 dB. The percentage increase is (2.0 / 3.5) * 100 ≈ 57.14%. The closest option is 60%.",
+    "difficult": true,
+    "table_id": "t_271",
+    "table_title": "Table 6.2E.3F.9-1: A-MPR for NS_29 NR SL-U UE power class 5",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0013",
+    "original_index": 13
+  },
+  {
+    "question": "If the 'Offset (RBs)' represents the starting position of the CORESET in the frequency domain, which of the following best describes the relationship between the offset and the number of symbols in the non-reserved entries?",
+    "choices": [
+      "The offset increases by 1 for each increment in the number of symbols.",
+      "The offset resets to 0 whenever the number of symbols changes.",
+      "The offset and number of symbols are inversely proportional.",
+      "The offset depends on the number of symbols.",
+      "The offset decreases by 1 for every 2 symbols added."
+    ],
+    "answer": 1,
+    "explanation": "Observing the non-reserved entries (Indexes 0-7), when the number of symbols changes from 1 to 2 (at Index 4), the offset resets to 0. Similarly, within each group of symbols (1 or 2), the offset increases by 1 for consecutive indexes.",
+    "difficult": true,
+    "table_id": "t_49",
+    "table_title": "Table 13-4A: Set of resource blocks and slot symbols of CORESET for Type0-PDCCH search space set when {SS/PBCH block, PDCCH} SCS is {30, 30} kHz for frequency bands operated with shared spectrum channel access",
+    "document_id": "38213-i60",
+    "document_title": "3GPP TS 38.213 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Physical layer procedures for control (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.213/38213-i60.zip",
+    "question_id": "q_0016",
+    "original_index": 16
+  },
+  {
+    "question": "What is the percentage increase in the number of non-zero $ m_0 $ values when $ N_{CS}^{PSFCH} $ increases from 2 to 3?",
+    "choices": [
+      "50%",
+      "100%",
+      "150%",
+      "200%",
+      "250%"
+    ],
+    "answer": 1,
+    "explanation": "For $ N_{CS}^{PSFCH} = 2 $, there is 1 non-zero $ m_0 $ value. For $ N_{CS}^{PSFCH} = 3 $, there are 2 non-zero values. The increase is 1 to 2, which is a 100% increase (1 / 1 * 100%).",
+    "difficult": true,
+    "table_id": "t_71",
+    "table_title": "Table 16.3-1: Set of cyclic shift pairs",
+    "document_id": "38213-i60",
+    "document_title": "3GPP TS 38.213 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Physical layer procedures for control (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.213/38213-i60.zip",
+    "question_id": "q_0017",
+    "original_index": 17
+  },
+  {
+    "question": "What is the ratio of the number of resource blocks (RBs) between the two types of interfering signals described in the table?",
+    "choices": [
+      "2:1",
+      "4:1",
+      "3:5",
+      "1:3",
+      "1:1"
+    ],
+    "answer": 1,
+    "explanation": "The 5 MHz signal uses 25 RBs while the 20 MHz signal uses 100 RBs. The ratio is 25:100, which simplifies to 1:4 or 4:1 depending on the direction of comparison.",
+    "difficult": true,
+    "table_id": "t_389",
+    "table_title": "Table 10.5.2.2-1: General OTA blocking requirement for BS type 1-O",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0023",
+    "original_index": 23
+  },
+  {
+    "question": "Which BS channel bandwidth has the largest absolute difference in interfering signal center frequency offset compared to the next higher bandwidth listed in the table?",
+    "choices": [
+      "20 MHz",
+      "25 MHz",
+      "30 MHz",
+      "40 MHz",
+      "50 MHz"
+    ],
+    "answer": 0,
+    "explanation": "The frequency offset for 20 MHz is ±2.5025 MHz, and for the next higher bandwidth (25 MHz) it is ±9.4675 MHz. The absolute difference is 9.4675 - 2.5025 = 6.965 MHz, which is the largest jump in the table. Other transitions (e.g., 25→30 MHz, 30→35 MHz) show much smaller differences.",
+    "difficult": true,
+    "table_id": "t_136",
+    "table_title": "Table 7.4.1.2-2: Base Station ACS interferer frequency offset values",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0034",
+    "original_index": 34
+  },
+  {
+    "question": "Which case has the largest absolute difference in Pinterferer values compared to another case?",
+    "choices": [
+      "Case 1 vs. Case 2",
+      "Case 2 vs. Case 3",
+      "Case 3 vs. Case 4",
+      "Case 1 vs. Case 5",
+      "Case 3 vs. Case 5"
+    ],
+    "answer": 4,
+    "explanation": "The Pinterferer values are: Case 1 (-56 dBm), Case 2 (-44 dBm), Case 3 (-15 dBm), Case 4 (-38 dBm), Case 5 (-224 dBm). The largest difference is between Case 3 (-15 dBm) and Case 5 (-224 dBm), which is 209 dB. This exceeds all other pairwise differences.",
+    "difficult": true,
+    "table_id": "t_589",
+    "table_title": "Table 7.6.2-2: In-band blocking for NR bands with FDL_high < 2700 MHz and FUL_high < 2700 MHz",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0035",
+    "original_index": 35
+  },
+  {
+    "question": "For a BS channel bandwidth of 10 MHz, how much does the P_REFSENS change when the sub-carrier spacing increases from 15 kHz to 60 kHz?",
+    "choices": [
+      "-0.1 dBm (no change)",
+      "+1.8 dBm (less sensitive)",
+      "+2.8 dBm (less sensitive)",
+      "-3.0 dBm (more sensitive)",
+      "-4.5 dBm (more sensitive)"
+    ],
+    "answer": 2,
+    "explanation": "At 10 MHz, P_REFSENS is -96.7 dBm for 15 kHz spacing and -93.9 dBm for 60 kHz spacing. The change is (-93.9) - (-96.7) = +2.8 dBm. This indicates the system requires 2.8 dBm more power (reduced sensitivity) at 60 kHz spacing.",
+    "difficult": true,
+    "table_id": "t_112",
+    "table_title": "Table 7.2.2-2: NR Medium Range BS reference sensitivity levels",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0043",
+    "original_index": 43
+  },
+  {
+    "question": "For the 100 MHz channel bandwidth, how many total CRC bits are added to the information bits per slot?",
+    "choices": [
+      "24",
+      "48",
+      "72",
+      "96",
+      "120"
+    ],
+    "answer": 1,
+    "explanation": "The table shows 2 code blocks per slot for 100 MHz. According to Note 2, each code block adds 24 bits of CRC. Thus, 2 × 24 = 48 total CRC bits per slot.",
+    "difficult": true,
+    "table_id": "t_682",
+    "table_title": "Table A.3.3.2-3: Fixed reference channel for receiver requirements (SCS 60 kHz, TDD, QPSK 1/3)",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0045",
+    "original_index": 45
+  },
+  {
+    "question": "Which BS type has the highest number of requirements marked as 'NA'?",
+    "choices": [
+      "BS type 1-C",
+      "BS type 1-H",
+      "BS type 1-O",
+      "BS type 2-O",
+      "All types have the same number of NAs"
+    ],
+    "answer": 0,
+    "explanation": "BS type 1-O, 1-H and 2-O have 17 'NA' entries, while BS types 1-C has 19 'NA' entries.",
+    "difficult": true,
+    "table_id": "t_04",
+    "table_title": "Table 4.6-1: Requirement set applicability",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0046",
+    "original_index": 46
+  },
+  {
+    "question": "Which reference channel experiences the smallest percentage reduction in total bits per slot when PT-RS is added?",
+    "choices": [
+      "G-FR2-A7-1",
+      "G-FR2-A7-2",
+      "G-FR2-A7-3",
+      "G-FR2-A7-4",
+      "All channels experience the same reduction"
+    ],
+    "answer": 4,
+    "explanation": "The percentage reduction in bits when PT-RS is added is consistent across all channels. For example, G-FR2-A7-1 reduces from 57024 to 54648 bits, a 4.166% decrease. The same ratio (4.166%) is observed in all channels, indicating a uniform impact of PT-RS configuration across the dataset.",
+    "difficult": true,
+    "table_id": "t_562",
+    "table_title": "Table A.7-1: FRC parameters for FR2-1 PUSCH performance requirements, transform precoding disabled, Additional DM-RS position = pos0 and 2 transmission layers (16QAM, R=434/1024)",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0048",
+    "original_index": 48
+  },
+  {
+    "question": "What is the ratio of configurations with all three power classes (1.5, 2, and 3) fully specified to those with at least one missing power class?",
+    "choices": [
+      "17:3",
+      "17:2",
+      "18:1",
+      "19:0",
+      "14:5"
+    ],
+    "answer": 0,
+    "explanation": "Out of 20 valid configurations (excluding the note row), 17 have all three power classes specified. Three configurations (CA_n8A-n78A, CA_n28A-n41A, and CA_n41A-n77A) have missing Class 1.5 values, resulting in a 17:3 ratio.",
+    "difficult": true,
+    "table_id": "t_348",
+    "table_title": "Table 6.2H.3.1-1: UE Power Class for inter-band UL CA with UL MIMO and/or TxD in one frequency band",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0049",
+    "original_index": 49
+  },
+  {
+    "question": "For bandwidths where the interfering signal is a 20 MHz DFT-s-OFDM NR signal, what is the average frequency offset?",
+    "choices": [
+      "2620 kHz",
+      "2530 kHz",
+      "2710 kHz",
+      "2612 kHz",
+      "2580 kHz"
+    ],
+    "answer": 3,
+    "explanation": "The offsets for 20 MHz DFT-s-OFDM entries are: ±2350, ±2350, ±2710 (seven times), ±2530 (twice). Summing these: (2350*2) + (2710*7) + (2530*2) = 4700 + 18970 + 5060 = 28730. Divided by 11 entries: 28730 / 11 = 2611.82 kHz. The closest option is 2612 kHz.",
+    "difficult": true,
+    "table_id": "t_159",
+    "table_title": "Table 7.7.2-4: Interfering signals for narrowband intermodulation requirement in FR1",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0051",
+    "original_index": 51
+  },
+  {
+    "question": "How many indices (0-7) explicitly require that co-scheduled UEs share the same root DMRS sequence as the reference UE?",
+    "choices": [
+      "5",
+      "6",
+      "7",
+      "4",
+      "3"
+    ],
+    "answer": 1,
+    "explanation": "Indices 1-6 explicitly state that co-scheduled UEs must share the same root DMRS sequence as the reference UE. Index 0 allows for co-scheduled UEs with different DMRS sequences, and index 7 is a catch-all for remaining cases, which may or may not involve the same DMRS sequence. Thus, six indices (1-6) require the same DMRS sequence.",
+    "difficult": true,
+    "table_id": "t_265",
+    "table_title": "Table 7.3.1.2.2-12: Co-scheduled UE information",
+    "document_id": "38212-i60",
+    "document_title": "3GPP TS 38.212 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Multiplexing and channel coding (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.212/38212-i60.zip",
+    "question_id": "q_0053",
+    "original_index": 53
+  },
+  {
+    "question": "Which modulation in CP-OFDM has the largest difference between A7 and A6 (dB)?",
+    "choices": [
+      "QPSK",
+      "16 QAM",
+      "64 QAM",
+      "256 QAM",
+      "QPSK and 16 QAM"
+    ],
+    "answer": 4,
+    "explanation": "Both QPSK and 16 QAM in CP-OFDM have A7=6.5 and A6=3.5, resulting in a 3 dB difference. 64 QAM lacks A6 data, and 256 QAM lacks A7 data, making them invalid for comparison.",
+    "difficult": true,
+    "table_id": "t_140",
+    "table_title": "Table 6.2.3.19-2: A-MPR for NS_50 (Power Class 3)",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0058",
+    "original_index": 58
+  },
+  {
+    "question": "Which SC demonstrates the most consistent performance across all three metrics (DL Coupling Loss, DL Geometry SIR, and DL Geometry SINR) at all three confidence levels?",
+    "choices": [
+      "SC8",
+      "SC7",
+      "SC6",
+      "SC10",
+      "SC15"
+    ],
+    "answer": 0,
+    "explanation": "SC8 has minimal variation in DL Coupling Loss (2.7 dB difference between 5% and 95%) and highly consistent DL Geometry SIR (9.7 to 10.1 dB) and SINR (7.5 to 8.5 dB). Other SCs like SC7 or SC6 show either higher coupling loss variation or less consistent SIR/SINR values. Therefore, SC8 is the most balanced.",
+    "difficult": true,
+    "table_id": "t_16",
+    "table_title": "Table 6.1.1.2-1: Calibration results on DL transmissions",
+    "document_id": "38821-g20",
+    "document_title": "3GPP TR 38.821 V16.2.0 (2023-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; Solutions for NR to support non-terrestrial networks (NTN) (Release 16)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.821/38821-g20.zip",
+    "question_id": "q_0064",
+    "original_index": 64
+  },
+  {
+    "question": "Which TPMI index range contains the most matrices that include both real and complex entries (i.e., matrices with both '1/-1' and 'j/-j')?",
+    "choices": [
+      "0 – 7",
+      "8 – 15",
+      "16 – 23",
+      "24 – 31",
+      "All ranges have the same count"
+    ],
+    "answer": 4,
+    "explanation": "Counting matrices with mixed entries:\r\n- 0–7: 4 matrices\r\n- 8–15: 4 matrices\r\n- 16–23: 4 matrices\r\n- 24–31: 4 matrices\r\nAll ranges have the same count (4).",
+    "difficult": true,
+    "table_id": "t_35",
+    "table_title": "Table 6.3.1.5-18: Intermediate precoding matrix \\(\\mathbf{W'}\\) for codebook1=ng1n2n2 and two-layer transmission using eight antenna ports with transform precoding disabled.",
+    "document_id": "38211-i60",
+    "document_title": "3GPP TS 38.211 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Physical channels and modulation (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.211/38211-i60.zip",
+    "question_id": "q_0071",
+    "original_index": 71
+  },
+  {
+    "question": "What percentage of values (excluding reserved) have the number of front-load symbols equal to the number of DMRS CDM groups without data?",
+    "choices": [
+      "50%",
+      "68.75%",
+      "75%",
+      "62.5%",
+      "70%"
+    ],
+    "answer": 2,
+    "explanation": "Out of 16 non-reserved values, 12 have matching front-load symbols and CDM groups (Values 1,2,4,5,6,9,10,11,12,13,14,15). 12/16 = 75%.",
+    "difficult": true,
+    "table_id": "t_210",
+    "table_title": "Table 7.3.1.1.2-48: Antenna port(s), transform precoder is disabled, dmrs-Type =1, multipanelSchemeSDM is not configured, dmrs-TypeEnh is configured, maxLength =2, rank = 3",
+    "document_id": "38212-i60",
+    "document_title": "3GPP TS 38.212 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Multiplexing and channel coding (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.212/38212-i60.zip",
+    "question_id": "q_0076",
+    "original_index": 76
+  },
+  {
+    "question": "Which combination of pre-coding and modulation scheme has the largest difference between Partial (dB) and Full (dB) values under Note 2?",
+    "choices": [
+      "DFT-s-OFDM with 256 QAM",
+      "CP-OFDM with QPSK",
+      "DFT-s-OFDM with QPSK",
+      "CP-OFDM with 256 QAM",
+      "DFT-s-OFDM with 64 QAM"
+    ],
+    "answer": 2,
+    "explanation": "Under Note 2 for DFT-s-OFDM, the Partial (dB) for QPSK is ≤16.0 dB, while the Full (dB) is ≤12.5 dB. The difference is 16.0 - 12.5 = 3.5 dB. This is the largest difference compared to other listed combinations.",
+    "difficult": true,
+    "table_id": "t_319",
+    "table_title": "Table 6.2F.3.4-2: A-MPR for NS_30 power class 3 with 1Tx",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0077",
+    "original_index": 77
+  },
+  {
+    "question": "Which channel bandwidth range shows the highest increase in EVM window length (W) per 5 MHz increase in bandwidth?",
+    "choices": [
+      "10-15 MHz",
+      "25-30 MHz",
+      "30-35 MHz",
+      "35-40 MHz",
+      "50-60 MHz"
+    ],
+    "answer": 3,
+    "explanation": "The increase in W from 35 MHz (164) to 40 MHz (220) is 56 over a 5 MHz bandwidth increase, yielding 11.2 per MHz. This is higher than other ranges (e.g., 25-30 MHz: +54/5 MHz = 10.8, 50-60 MHz: +110/10 MHz = 11).",
+    "difficult": true,
+    "table_id": "t_716",
+    "table_title": "Table F.5.4-1: EVM window length for extended CP for NR, FR1, 60 kHz SCS",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0080",
+    "original_index": 80
+  },
+  {
+    "question": "How many rows have a $\\mathbf{w}_{\\text{f}}$ vector that alternates signs (e.g., [1,-1,1,-1]) and a $\\mathbf{w}_{\\text{t}}$ vector with opposite signs (e.g., [1,-1])?",
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "Rows 7, 9, 11, 19, and 23 meet both conditions: $\\mathbf{w}_{\\text{f}} = [1,-1,1,-1]$ and $\\mathbf{w}_{\\text{t}} = [1,-1]$. This totals four rows.",
+    "difficult": true,
+    "table_id": "t_86",
+    "table_title": "Table 6.4.1.1.3-2: Parameters for PUSCH DM-RS configuration type 2.",
+    "document_id": "38211-i60",
+    "document_title": "3GPP TS 38.211 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Physical channels and modulation (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.211/38211-i60.zip",
+    "question_id": "q_0089",
+    "original_index": 89
+  },
+  {
+    "question": "What is the ratio of configurations with 96 RBs and a 0 offset to those with 96 RBs and a 56 offset, excluding reserved entries?",
+    "choices": [
+      "1:1",
+      "1:2",
+      "2:1",
+      "3:2",
+      "2:3"
+    ],
+    "answer": 0,
+    "explanation": "For 96 RB configurations (indices 3-8), there are three entries with 0 offset (3, 5, 7) and three entries with 56 offset (4, 6, 8). This creates a 1:1 ratio.",
+    "difficult": true,
+    "table_id": "t_50",
+    "table_title": "Table 13-5: Set of resource blocks and slot symbols of CORESET for Type0-PDCCH search space set when {SS/PBCH block, PDCCH} SCS is {30, 15} kHz for frequency bands with minimum channel bandwidth 40MHz or for the frequency bands defined by note 17 of Table 5.2-1 in [8-1, TS 38.101-1]",
+    "document_id": "38213-i60",
+    "document_title": "3GPP TS 38.213 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Physical layer procedures for control (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.213/38213-i60.zip",
+    "question_id": "q_0093",
+    "original_index": 93
+  },
+  {
+    "question": "Which channel bandwidth provides the highest ratio of maximum throughput (Mbps) to allocated resource blocks?",
+    "choices": [
+      "5 MHz",
+      "20MHz",
+      "25 MHz",
+      "30 MHz",
+      "50 MHz"
+    ],
+    "answer": 3,
+    "explanation": "To determine the highest ratio, divide the 'Max. Throughput' by 'Allocated resource blocks' for each bandwidth. For 50 MHz: 144.301 / 270 ≈ 0.5344 Mbps/RB. For 40 MHz: 114.720 / 216 ≈ 0.5311 Mbps/RB. For 30 MHz: 86.842 / 160 ≈ 0.5428 Mbps/RB. For 5 MHz: 13.517 / 25 ≈ 0.5407 Mbps/RB. 40 MHz has the highest ratio.",
+    "difficult": true,
+    "table_id": "t_673",
+    "table_title": "Table A.3.2.4-1: Fixed reference channel for maximum input level receiver requirements (SCS 15 kHz, FDD, 256QAM)",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0096",
+    "original_index": 96
+  },
+  {
+    "question": "Which L_CRB has the highest ratio of payload size to total modulated symbols per slot?",
+    "choices": [
+      "L_CRB = 1",
+      "L_CRB = 24",
+      "L_CRB = 100",
+      "L_CRB = 180",
+      "L_CRB = 270"
+    ],
+    "answer": 0,
+    "explanation": "The ratio is calculated as payload size / total modulated symbols. For L_CRB = 1, 408 / 132 ≈ 3.09. This is higher than other values (e.g., L_CRB = 100: 39936 / 13200 ≈ 3.03). The highest ratio occurs at L_CRB = 1 due to the minimal overhead from CRC and code blocks.",
+    "difficult": true,
+    "table_id": "t_657",
+    "table_title": "Table A.2.2.4-1: Reference Channels for DFT-s-OFDM 64QAM",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0100",
+    "original_index": 100
+  },
+  {
+    "question": "Which modulation and waveform type has the largest difference between the highest and lowest A-MPR values for Power Class 2 (PC2) Outer/Inner measurements across all categories?",
+    "choices": [
+      "CP-OFDM QPSK",
+      "DFT-s-OFDM 16 QAM",
+      "DFT-s-OFDM 64 QAM",
+      "DFT-s-OFDM PI/2 BPSK",
+      "CP-OFDM 16 QAM"
+    ],
+    "answer": 3,
+    "explanation": "DFT-s-OFDM PI/2 BPSK has PC2 values of ≤10 dB (A1), ≤8.5 dB (A2), ≤5 dB (A3), and ≤6 dB (A4). The difference between the highest (10 dB) and lowest (5 dB) is 5 dB, which is the largest among all options. Other modulations have smaller ranges or fewer categories to compare.",
+    "difficult": true,
+    "table_id": "t_136",
+    "table_title": "Table 6.2.3.18-2: A-MPR for modulation and waveform type (Power Class 2 and 3)",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0103",
+    "original_index": 103
+  },
+  {
+    "question": "Which waveform shows a more significant increase in A7 (dB) Inner value from QPSK to 256 QAM modulation?",
+    "choices": [
+      "DFT-s-OFDM",
+      "CP-OFDM",
+      "Both show the same increase",
+      "Neither shows an increase",
+      "The data is insufficient to determine"
+    ],
+    "answer": 2,
+    "explanation": "DFT-s-OFDM exhibits a 2.5 dB increase in A7 Inner (3 dB to 5.5 dB) from QPSK to 256 QAM, and CP-OFDM shows a 2.5 dB increase as well (4.5 dB to 7 dB).",
+    "difficult": true,
+    "table_id": "t_110",
+    "table_title": "Table 6.2.3.6-2a: A-MPR for NS_43 (Power Class 2)",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0104",
+    "original_index": 104
+  },
+  {
+    "question": "Which bandwidth demonstrates the highest ratio of allocated resource blocks to subchannel size, suggesting the most extensive resource allocation per subchannel?",
+    "choices": [
+      "10 MHz",
+      "20 MHz",
+      "30 MHz and 80 MHz",
+      "60 MHz",
+      "80 MHz and 100 MHz"
+    ],
+    "answer": 4,
+    "explanation": "The ratio of allocated resource blocks to subchannel size is calculated as follows: 10 MHz: 24 / 12 = 2; 20 MHz: 50 / 10 = 5; 30 MHz: 75 / 15 = 5; 40 MHz: 105 / 15 = 7; 60 MHz: 160 / 10 = 16; 80 MHz: 216 / 12 = 18; 100 MHz: 270 / 15 = 18. Both 80 MHz and 100 MHz have a ratio of 18.",
+    "difficult": true,
+    "table_id": "t_696",
+    "table_title": "Table A.7.2-2: Fixed reference channel for V2X receiver requirements (SCS 30 kHz, QPSK)",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0106",
+    "original_index": 106
+  },
+  {
+    "question": "Which channel bandwidth has the highest ratio of binary channel bits per slot to the number of code blocks per slot?",
+    "choices": [
+      "10 MHz",
+      "20 MHz",
+      "50 MHz",
+      "80 MHz",
+      "100 MHz"
+    ],
+    "answer": 1,
+    "explanation": "For each bandwidth, divide the binary channel bits per slot by the number of code blocks per slot. For 20 MHz: 33048 / 3 = 11016 (highest among all options). Other bandwidths show lower ratios (e.g., 10 MHz: 6480 / 1 = 6480; 50 MHz: 86184 / 8 = 10773).",
+    "difficult": true,
+    "table_id": "t_671",
+    "table_title": "Table A.3.2.3-2: Fixed reference channel for maximum input level receiver requirements (SCS 30 kHz, FDD, 64QAM)",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0108",
+    "original_index": 108
+  },
+  {
+    "question": "What is the difference in average normalized delay between the first 10 taps and the last 10 taps?",
+    "choices": [
+      "4.00",
+      "3.50",
+      "4.50",
+      "5.00",
+      "3.00"
+    ],
+    "answer": 0,
+    "explanation": "The first 10 taps average 0.5915 units of delay, while the last 10 average 4.5939. The difference is 4.5939 - 0.5915 ≈ 4.0024, closest to 4.00.",
+    "difficult": true,
+    "table_id": "t_45",
+    "table_title": "Table 7.7.2-1: TDL-A",
+    "document_id": "38901-i00",
+    "document_title": "3GPP TR 38.901 V18.0.0 (2024-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; Study on channel model for frequencies from 0.5 to 100 GHz (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-i00.zip",
+    "question_id": "q_0113",
+    "original_index": 113
+  },
+  {
+    "question": "What is the ratio of the average number of symbols used in PUCCH format 1 entries to that of PUCCH format 0 entries?",
+    "choices": [
+      "4.5",
+      "4.85",
+      "5.0",
+      "5.5",
+      "6.0"
+    ],
+    "answer": 1,
+    "explanation": "For PUCCH format 1, the total number of symbols across all entries is (4×4) + (4×10) + (5×14) = 126 symbols across 13 entries, giving an average of 126/13 ≈ 9.69. For format 0, all 3 entries use 2 symbols, averaging 2. The ratio is 9.69/2 ≈ 4.85.",
+    "difficult": true,
+    "table_id": "t_14",
+    "table_title": "Table 9.2.1-1: PUCCH resource sets before dedicated PUCCH resource configuration",
+    "document_id": "38213-i60",
+    "document_title": "3GPP TS 38.213 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Physical layer procedures for control (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.213/38213-i60.zip",
+    "question_id": "q_0123",
+    "original_index": 123
+  },
+  {
+    "question": "What is the percentage of indices in the *codebookSubset* = *fullyAndPartialAndNonCoherent* that are allocated to 1-layer configurations (excluding reserved indices)?",
+    "choices": [
+      "35%",
+      "45%",
+      "50%",
+      "60%",
+      "25%"
+    ],
+    "answer": 1,
+    "explanation": "In the *fullyAndPartialAndNonCoherent* column, 1-layer configurations span indices 0-3 (4 indices), 12-19 (8 indices), and 32-47 (16 indices), totaling 28 indices. Total valid indices (excluding reserved 62-63) are 62. The percentage is (28/62) × 100 ≈ 45.16%, rounded to 45%.",
+    "difficult": true,
+    "table_id": "t_98",
+    "table_title": "Table 7.3.1.1.2-2: Precoding information and number of layers or Second Precoding information, for 4 antenna ports, if transform precoder is disabled, maxRank = 2 or 3 or 4 or max{ maxRank , maxRankSFN } = 2 or 3 or 4 or max{ maxRank , maxRankSDM } = 2 or 3 or 4 or maxRankSDM = 2, and ul-FullPowerTransmission is not configured or configured to fullpowerMode2 or configured to fullpower",
+    "document_id": "38212-i60",
+    "document_title": "3GPP TS 38.212 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Multiplexing and channel coding (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.212/38212-i60.zip",
+    "question_id": "q_0124",
+    "original_index": 124
+  },
+  {
+    "question": "What is the percentage reduction in total bits per slot when PT-RS is enabled compared to without PT-RS for all reference channels?",
+    "choices": [
+      "4.166%",
+      "5%",
+      "3.333%",
+      "4.166%",
+      "Varies per channel"
+    ],
+    "answer": 3,
+    "explanation": "For G-FR2-A5-11: (38,016 - 36,432)/38,016 = 1,584/38,016 = 4.166%. Similarly, G-FR2-A5-12: (152,064 - 145,728)/152,064 = 6,336/152,064 = 4.166%. G-FR2-A5-13: (38,016 - 36,432)/38,016 = 4.166%. The percentage reduction is consistent across all channels.",
+    "difficult": true,
+    "table_id": "t_551",
+    "table_title": "Table A.5-4A: FRC parameters for FR2-2 PUSCH performance requirements, transform precoding disabled, Additional DM-RS position = pos1 and 1 transmission layer (64QAM, R=567/1024)",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0125",
+    "original_index": 125
+  },
+  {
+    "question": "Which value has the largest difference between its two DMRS ports?",
+    "choices": [
+      "13",
+      "12",
+      "4",
+      "5",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "Value 13 uses ports 13 and 15, which have a difference of 2. This is the largest difference in the table. Values like 12 (16–17) and 5 (4–5) have smaller differences (1).",
+    "difficult": true,
+    "table_id": "t_218",
+    "table_title": "Table 7.3.1.1.2-55: Antenna port(s), transform precoder is disabled, dmrs-Type =2, dmrs-TypeEnh is configured, maxLength =1, rank = 2",
+    "document_id": "38212-i60",
+    "document_title": "3GPP TS 38.212 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Multiplexing and channel coding (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.212/38212-i60.zip",
+    "question_id": "q_0126",
+    "original_index": 126
+  },
+  {
+    "question": "Which of the following statements correctly compares the average offset (RBs) for CORESET configurations with 24 RBs versus those with 48 RBs?",
+    "choices": [
+      "The average offset for 24 RBs is 6.5, and for 48 RBs is 19.",
+      "The average offset for 24 RBs is 7, and for 48 RBs is 18.",
+      "The average offset for 24 RBs is 8, and for 48 RBs is 19.",
+      "The average offset for 24 RBs is 9, and for 48 RBs is 18.",
+      "The average offset for 24 RBs is 8, and for 48 RBs is 17."
+    ],
+    "answer": 0,
+    "explanation": "For 24 RBs, there are 8 entries with offsets 5, 6, 7, 8 (repeated twice each for 2 and 3 symbols). The sum is (5+6+7+8)*2 = 52, average = 52/8 = 6.5. For 48 RBs, 6 entries with offsets 18, 20 (repeated thrice each for 1, 2, 3 symbols). The sum is (18+20)*3 = 114, average = 114/6 = 19.",
+    "difficult": true,
+    "table_id": "t_46",
+    "table_title": "Table 13-2: Set of resource blocks and slot symbols of CORESET for Type0-PDCCH search space set when {SS/PBCH block, PDCCH} SCS is {15, 30} kHz for frequency bands with minimum channel bandwidth 5 MHz or 10 MHz",
+    "document_id": "38213-i60",
+    "document_title": "3GPP TS 38.213 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Physical layer procedures for control (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.213/38213-i60.zip",
+    "question_id": "q_0128",
+    "original_index": 128
+  },
+  {
+    "question": "For multiplexing pattern 3 and when $k_{SSB} > 0$, what is the average offset in RBs?",
+    "choices": [
+      "7.5",
+      "28.5",
+      "24",
+      "15",
+      "48"
+    ],
+    "answer": 1,
+    "explanation": "Indices 12 and 14 have offsets of 21 when $k_{SSB} > 0$, and indices 13 and 15 have offsets of 24 and 48, respectively. The average is (21 + 24 + 21 + 48) / 4 = 114/ 4 = 28.5.",
+    "difficult": true,
+    "table_id": "t_56",
+    "table_title": "Table 13-10A: Set of resource blocks and slot symbols of CORESET for Type0-PDCCH search space set when {SS/PBCH block, PDCCH} SCS is {120, 120} kHz, {480, 480} kHz, or {960, 960} kHz for FR2-2",
+    "document_id": "38213-i60",
+    "document_title": "3GPP TS 38.213 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Physical layer procedures for control (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.213/38213-i60.zip",
+    "question_id": "q_0132",
+    "original_index": 132
+  },
+  {
+    "question": "Across all layers and codebook subsets, which codebookSubset has the greatest total number of reserved indices?",
+    "choices": [
+      "codebookSubset = fullyAndPartialAndNonCoherent",
+      "codebookSubset = partialAndNonCoherent",
+      "codebookSubset = nonCoherent",
+      "All subsets have equal totals",
+      "The table does not provide sufficient data"
+    ],
+    "answer": 0,
+    "explanation": "Aggregating reserved indices: fullyAndPartialAndNonCoherent (1 layer: 4, 2 layers: 10, 3 layers: 25, 4 layers: 27 = 66 total), partialAndNonCoherent (1 layer: 4, 2 layers: 2, 3 layers: 13, 4 layers: 13 = 32 total), nonCoherent (1 layer: 4, 2 layers: 2, 3 layers: 7, 4 layers: 0 = 13 total). The highest is fullyAndPartialAndNonCoherent.",
+    "difficult": true,
+    "table_id": "t_101",
+    "table_title": "Table 7.3.1.1.2-2C: Second precoding information, for 4 antenna ports, if transform precoder is disabled, maxRank = 2 or 3 or 4 or maxRankSFN = 2, and ul-FullPowerTransmission is not configured or configured to fullpowerMode2 or configured to fullpower",
+    "document_id": "38212-i60",
+    "document_title": "3GPP TS 38.212 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Multiplexing and channel coding (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.212/38212-i60.zip",
+    "question_id": "q_0134",
+    "original_index": 134
+  },
+  {
+    "question": "What is the difference in OTA reference sensitivity levels when moving from a 10 MHz bandwidth with 15 kHz sub-carrier spacing to the same bandwidth with 60 kHz sub-carrier spacing?",
+    "choices": [
+      "2.8 dB improvement (more negative)",
+      "2.8 dB degradation (less negative)",
+      "1.8 dB improvement",
+      "3.5 dB degradation",
+      "No significant difference"
+    ],
+    "answer": 1,
+    "explanation": "For 10 MHz bandwidth, 15 kHz spacing yields -101.7 dBm (row 1), and 60 kHz spacing yields -98.9 dBm (row 3). The difference is -98.9 - (-101.7) = 2.8 dB, indicating a degradation (less negative) of 2.8 dB when spacing increases to 60 kHz.",
+    "difficult": true,
+    "table_id": "t_369",
+    "table_title": "Table 10.3.2-1: Wide Area BS reference sensitivity levels",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0150",
+    "original_index": 150
+  },
+  {
+    "question": "What is the percentage increase in wanted signal mean power when the BS channel bandwidth increases from 20 MHz to 80 MHz for a subcarrier spacing of 30 kHz?",
+    "choices": [
+      "110%",
+      "245%",
+      "307%",
+      "402%",
+      "572%"
+    ],
+    "answer": 2,
+    "explanation": "For a subcarrier spacing of 30 kHz, the wanted signal mean power increases from -62.8 dBm (20 MHz) to -56.7 dBm (80 MHz). The difference is (-56.7 - (-62.8)) = 6.1 dB. Because dBm is logarithmic, a 6.1 dB increase corresponds to a linear power ratio of 10^{6.1/10}≈4.07, i.e. the power is about 4.07 times larger, which is approximately a 307.4% increase in linear power.",
+    "difficult": true,
+    "table_id": "t_131",
+    "table_title": "Table 7.3.2-3c: Local area BS dynamic range for band n96 and n102",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0152",
+    "original_index": 152
+  },
+  {
+    "question": "Which value has the same number of DMRS CDM groups without data as Value 5, half as many front-load symbols as Value 13, and twice as many DMRS ports as Value 13?",
+    "choices": [
+      "3",
+      "25",
+      "4",
+      "1",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "Value 5 has 2 DMRS CDM groups without data. Value 13 has 2 front-load symbols (half of that is 1) and 1 DMRS port (double is 2). Value 4 has 2 DMRS CDM groups without data, 1 front-load symbol, and 2 DMRS ports. Therefore, Value 4 is the correct option.",
+    "difficult": true,
+    "table_id": "t_155",
+    "table_title": "Table 7.3.1.1.2-20: Antenna port(s), transform precoder is disabled, dmrs-Type =2, dmrs-TypeEnh is not configured, maxLength =2, rank=1",
+    "document_id": "38212-i60",
+    "document_title": "3GPP TS 38.212 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Multiplexing and channel coding (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.212/38212-i60.zip",
+    "question_id": "q_0153",
+    "original_index": 153
+  },
+  {
+    "question": "What is the ratio of the number of rows with M=1 to those with M=1/2 among rows where O is non-zero?",
+    "choices": [
+      "1:1",
+      "1:2",
+      "2:1",
+      "3:4",
+      "4:3"
+    ],
+    "answer": 1,
+    "explanation": "Non-zero O rows are Index 2 (M=1), 3 (M=1/2), 4 (M=1), 5 (M=1/2), 7 (M=1/2), 8 (M=1/2), 9 (M=1), 10 (M=1/2), 11 (M=1/2), and 13 (M=2). Excluding Index 13 (M=2), there are 3 rows with M=1 and 6 rows with M=1/2. The ratio is 3:6, simplifying to 1:2. Therefore, the correct answer is \"1:2\".",
+    "difficult": true,
+    "table_id": "t_58",
+    "table_title": "Table 13-12: Parameters for PDCCH monitoring occasions for Type0-PDCCH CSS set - SS/PBCH block and CORESET multiplexing pattern 1 and FR2-1, or SS/PBCH block and CORESET multiplexing pattern 1 and FR2-NTN, or SS/PBCH block and CORESET multiplexing pattern 1 and {SS/PBCH block, PDCCH} SCS {120, 120} kHz in FR2-2",
+    "document_id": "38213-i60",
+    "document_title": "3GPP TS 38.213 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Physical layer procedures for control (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.213/38213-i60.zip",
+    "question_id": "q_0155",
+    "original_index": 155
+  },
+  {
+    "question": "Which band has the largest difference in the number of N_REF values between ΔF_Raster 60 kHz and 120 kHz?",
+    "choices": [
+      "n257",
+      "n258",
+      "n259",
+      "n260",
+      "n261"
+    ],
+    "answer": 2,
+    "explanation": "n259 has 66,667 N_REF values for ΔF_Raster 60 kHz and 33,334 for ΔF_Raster 120 kHz, resulting in a difference of 33,333. This is the largest difference among the listed bands.",
+    "difficult": true,
+    "table_id": "t_21",
+    "table_title": "Table 5.4.2.3-2: Applicable NR-ARFCN per operating band in FR2",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0157",
+    "original_index": 157
+  },
+  {
+    "question": "For QPSK modulation, what is the difference between the maximum A2(dB) and A5(dB) values when comparing DFT-s-OFDM and CP-OFDM waveforms?",
+    "choices": [
+      "1.5 dB (A2) + 1.0 dB (A5) = 2.5 dB total difference",
+      "1.5 dB (A2) - 1.0 dB (A5) = 0.5 dB net difference",
+      "1.5 dB (A2) × 1.0 dB (A5) = 1.5 dB product difference",
+      "1.5 dB (A2) ÷ 1.0 dB (A5) = 1.5 dB ratio difference",
+      "No difference since both A2 and A5 are the same across waveforms"
+    ],
+    "answer": 0,
+    "explanation": "For QPSK, DFT-s-OFDM has A2 = ≤11 and A5 = ≤3, while CP-OFDM has A2 = ≤12.5 and A5 = ≤4. The differences are 1.5 dB for A2 and 1.0 dB for A5, totaling 2.5 dB. This requires calculating both individual differences and summing them.",
+    "difficult": true,
+    "table_id": "t_138",
+    "table_title": "Table 6.2.3.18-4: A-MPR for NS_47 (Power Class 1.5)",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0159",
+    "original_index": 159
+  },
+  {
+    "question": "For the eight-antenna configuration, what is the exponent of α in the (2,5) position of the correlation matrix?",
+    "choices": [
+      "16/49",
+      "25/49",
+      "36/49",
+      "4/49",
+      "9/49"
+    ],
+    "answer": 4,
+    "explanation": "The (2,5) position corresponds to the second row and fifth column of the matrix. In the eight-antenna matrix, this position has the exponent 9/49.",
+    "difficult": true,
+    "table_id": "t_601",
+    "table_title": "Table G.2.3.1.1-1: gNB correlation matrix",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0160",
+    "original_index": 160
+  },
+  {
+    "question": "What is the relationship between the reserved range start index for N_SRS = k and the previous N_SRS = k-1?",
+    "choices": [
+      "Reserved start for N_SRS = k is the same as for N_SRS = k-1",
+      "Reserved start for N_SRS = k is 5 more than for N_SRS = k-1",
+      "Reserved start for N_SRS = k is k added to the reserved start of N_SRS = k-1",
+      "Reserved start for N_SRS = k is double the reserved start of N_SRS = k-1",
+      "No consistent relationship exists"
+    ],
+    "answer": 2,
+    "explanation": "The reserved start for N_SRS = k is calculated by adding k to the reserved start of N_SRS = k-1. For example: N_SRS = 5 (15) + 6 = 21 (N_SRS = 6), 21 + 7 = 28 (N_SRS = 7), and 28 + 8 = 36 (N_SRS = 8). This pattern is explicitly observable in the table data.",
+    "difficult": true,
+    "table_id": "t_174",
+    "table_title": "Table 7.3.1.1.2-29B: SRI indication, for non-codebook based PUSCH transmission, \\(\\mathbf{N}_{\\mathbf{SRS}}\\mathbf{> 4}\\) , \\(\\mathbf{L}_{\\mathbf{\\max}}\\mathbf{= 2}\\)",
+    "document_id": "38212-i60",
+    "document_title": "3GPP TS 38.212 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Multiplexing and channel coding (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.212/38212-i60.zip",
+    "question_id": "q_0166",
+    "original_index": 166
+  },
+  {
+    "question": "For 3 layers, what is the ratio of reserved indices between codebookSubset = fullyAndPartialAndNonCoherent and codebookSubset = nonCoherent?",
+    "choices": [
+      "25:7",
+      "13:7",
+      "7:25",
+      "3:1",
+      "The table does not provide 3-layer data"
+    ],
+    "answer": 0,
+    "explanation": "For 3 layers: fullyAndPartialAndNonCoherent has 7-31 (25 reserved indices), and nonCoherent has 1-7 (7 reserved indices). The ratio is 25:7.",
+    "difficult": true,
+    "table_id": "t_101",
+    "table_title": "Table 7.3.1.1.2-2C: Second precoding information, for 4 antenna ports, if transform precoder is disabled, maxRank = 2 or 3 or 4 or maxRankSFN = 2, and ul-FullPowerTransmission is not configured or configured to fullpowerMode2 or configured to fullpower",
+    "document_id": "38212-i60",
+    "document_title": "3GPP TS 38.212 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Multiplexing and channel coding (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.212/38212-i60.zip",
+    "question_id": "q_0169",
+    "original_index": 169
+  },
+  {
+    "question": "After which tap does the power in dB start to decrease continuously for the next five consecutive taps?",
+    "choices": [
+      "Tap 12",
+      "Tap 13",
+      "Tap 16",
+      "Tap 19",
+      "Tap 21"
+    ],
+    "answer": 1,
+    "explanation": "Starting from Tap 13 (-5.1 dB), the power decreases consecutively for five taps: -6.8 (Tap 14), -8.7 (Tap 15), -13.2 (Tap 16), -13.9 (Tap 17), and -13.9 (Tap 18).",
+    "difficult": true,
+    "table_id": "t_47",
+    "table_title": "Table 7.7.2-3: TDL-C",
+    "document_id": "38901-i00",
+    "document_title": "3GPP TR 38.901 V18.0.0 (2024-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; Study on channel model for frequencies from 0.5 to 100 GHz (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-i00.zip",
+    "question_id": "q_0170",
+    "original_index": 170
+  },
+  {
+    "question": "Which maxRank has the largest number of usable (non-reserved) bit field indices?",
+    "choices": [
+      "maxRank = 5",
+      "maxRank = 6",
+      "maxRank = 7",
+      "maxRank = 8",
+      "All maxRanks have the same number"
+    ],
+    "answer": 3,
+    "explanation": "maxRank = 8 has 259 usable indices (0-258), while maxRank = 7 has 258, maxRank = 6 has 250, and maxRank = 5 has 222. The higher the maxRank, the greater the range of usable indices before encountering reserved values.",
+    "difficult": true,
+    "table_id": "t_127",
+    "table_title": "Table 7.3.1.1.2-5Q: Precoding information and number of layers, for 8 antenna ports, if transform precoder is disabled, maxRank = 5, 6, 7, 8, CodebookTypeUL=codebook4, and ul-FullPowerTransmission is configured to fullpowerMode1",
+    "document_id": "38212-i60",
+    "document_title": "3GPP TS 38.212 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Multiplexing and channel coding (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.212/38212-i60.zip",
+    "question_id": "q_0195",
+    "original_index": 195
+  },
+  {
+    "question": "Which NR band is included in a CA configuration that has no uplink configurations and is not part of any other CA configuration?",
+    "choices": [
+      "n1",
+      "n40",
+      "n105",
+      "n78",
+      "n28"
+    ],
+    "answer": 4,
+    "explanation": "Band n28 is only included in the first CA configuration (CA_n1A-n3A-n7A-n28A-n38A-n78A<sup>2</sup>), which has no uplink configurations listed. It does not appear in any other CA configuration, making it the correct answer.",
+    "difficult": true,
+    "table_id": "t_74",
+    "table_title": "Table 5.5A.3.5-1: NR CA configurations and bandwidth combinations sets defined for inter-band CA (six bands)",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0196",
+    "original_index": 196
+  },
+  {
+    "question": "What percentage of non-reserved entries with a multiplexing pattern of 1 have a N_symb^CORESET of 2?",
+    "choices": [
+      "25%",
+      "50%",
+      "66.67%",
+      "75%",
+      "100%"
+    ],
+    "answer": 1,
+    "explanation": "Pattern 1 has 4 non-reserved entries (indices 0-3). Two of these (indices 2 and 3) have N_symb^CORESET = 2. The percentage is (2/4) × 100 = 50%. The correct answer is B.",
+    "difficult": true,
+    "table_id": "t_55",
+    "table_title": "Table 13-10: Set of resource blocks and slot symbols of CORESET for Type0-PDCCH search space set when {SS/PBCH block, PDCCH} SCS is {240, 120} kHz",
+    "document_id": "38213-i60",
+    "document_title": "3GPP TS 38.213 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Physical layer procedures for control (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.213/38213-i60.zip",
+    "question_id": "q_0206",
+    "original_index": 206
+  },
+  {
+    "question": "How many distinct parameters in the table are explicitly stated as requiring reporting by the companies?",
+    "choices": [
+      "2",
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "The parameters requiring company reporting are: Handover Margin, Scheduler, and Overhead due to control channel. These three are explicitly marked as needing company-provided values in the table or its associated notes.",
+    "difficult": true,
+    "table_id": "t_13",
+    "table_title": "Table 6.1.1.1-7: SLS parameters for performance evaluation",
+    "document_id": "38821-g20",
+    "document_title": "3GPP TR 38.821 V16.2.0 (2023-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; Solutions for NR to support non-terrestrial networks (NTN) (Release 16)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.821/38821-g20.zip",
+    "question_id": "q_0208",
+    "original_index": 208
+  },
+  {
+    "question": "Which NR Band supports the most distinct channel bandwidth configurations?",
+    "choices": [
+      "n46",
+      "n96",
+      "n64",
+      "All bands have the same number of distinct configurations",
+      "None of the above"
+    ],
+    "answer": 1,
+    "explanation": "n96 band supports five distinct channel bandwidth configurations: 20, 40, 60, 80, and 100 MHz.",
+    "difficult": true,
+    "table_id": "t_259",
+    "table_title": "Table 6.2E.3F.1-1: Additional maximum power reduction (A-MPR)",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0211",
+    "original_index": 211
+  },
+  {
+    "question": "If the footnote condition (outer MPR = 5.5 dB) applies to all outer bandwidth class B values in DFT-s-OFDM, what is the maximum MPR difference between DFT-s-OFDM and CP-OFDM for outer bandwidth class B across all modulation schemes?",
+    "choices": [
+      "2.0 dB",
+      "1.5 dB",
+      "1.0 dB",
+      "0.5 dB",
+      "0.0 dB"
+    ],
+    "answer": 2,
+    "explanation": "Under the footnote condition, DFT-s-OFDM outer MPRs for 256QAM become 5.5 dB (from 6.0 dB). CP-OFDM 256QAM remains at 6.5 dB. The difference is 6.5 - 5.5 = 1.0 dB. This is the maximum difference across all schemes.",
+    "difficult": true,
+    "table_id": "t_183",
+    "table_title": "Table 6.2A.2.1-1a: Contiguous RB allocation for Power Class 2",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0213",
+    "original_index": 213
+  },
+  {
+    "question": "Which TPMI index range contains more matrices where the first four elements are all 1s?",
+    "choices": [
+      "0 – 7",
+      "8 – 15",
+      "Both ranges have the same number",
+      "The table does not provide sufficient data to determine",
+      "None of the above"
+    ],
+    "answer": 0,
+    "explanation": "In the 0–7 range, matrices at TPMI indices 0, 1, 2, and 3 have the first four elements as [1,1,1,1]. In the 8–15 range, no matrices have the first four elements as [1,1,1,1].",
+    "difficult": true,
+    "table_id": "t_34",
+    "table_title": "Table 6.3.1.5-17: Intermediate precoding matrix \\(\\mathbf{W'}\\) for codebook1=ng1n2n2 and single-layer transmission using eight antenna ports.",
+    "document_id": "38211-i60",
+    "document_title": "3GPP TS 38.211 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Physical channels and modulation (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.211/38211-i60.zip",
+    "question_id": "q_0242",
+    "original_index": 242
+  },
+  {
+    "question": "What percentage of sources using 'MMSE with IRC' as the receiver type have a 'Long-term' CSI assumption?",
+    "choices": [
+      "50%",
+      "62.5%",
+      "75%",
+      "37.5%",
+      "25%"
+    ],
+    "answer": 1,
+    "explanation": "Of the 8 sources using 'MMSE with IRC' (Sources 3, 9, 10, 11, 12, 13, 15, 18), 5 have 'Long-term' CSI assumption (Sources 3, 13, 15, 18, and 11). This yields (5/8) * 100 = 62.5%. Therefore, the correct answer is B.",
+    "difficult": true,
+    "table_id": "t_39",
+    "table_title": "Table 10.2-1: Simulation parameters (DL, FDD)",
+    "document_id": "36814-920",
+    "document_title": "3GPP TR 36.814 V9.2.0 (2017-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; Evolved Universal Terrestrial Radio Access (E-UTRA); Further advancements for E-UTRA physical layer aspects (Release 9)",
+    "document_url": "https://www.3gpp.org/ftp//Specs/archive/36_series/36.814/36814-920.zip",
+    "question_id": "q_0255",
+    "original_index": 255
+  },
+  {
+    "question": "Which reference channel has the highest code block size including CRC to total bits per slot ratio?",
+    "choices": [
+      "G-FR1-A3B-1",
+      "G-FR1-A3B-2",
+      "G-FR1-A3B-3",
+      "G-FR1-A3B-4",
+      "All have equal ratios"
+    ],
+    "answer": 0,
+    "explanation": "The ratios are: G-FR1-A3B-1 = 192/600 = 0.32, G-FR1-A3B-2 = 384/1248 ≈ 0.308, G-FR1-A3B-3 = 184/576 ≈ 0.319, G-FR1-A3B-4 = 784/2544 ≈ 0.308. G-FR1-A3B-1 has the highest ratio at 0.32.",
+    "difficult": true,
+    "table_id": "t_532",
+    "table_title": "Table A.3B-1: FRC parameters for FR1 PUSCH performance requirements, transform precoding disabled, additional DM-RS position = pos0 and 1 transmission layer (QPSK, R=308/1024)",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0257",
+    "original_index": 257
+  },
+  {
+    "question": "Which of the following Δf_BE_offset has a basic limit that is a linear function of f_BE_offset with a positive slope?",
+    "choices": [
+      "500 kHz",
+      "5 MHz",
+      "25 MHz",
+      "45 MHz",
+      "59.5 MHz"
+    ],
+    "answer": 4,
+    "explanation": "The 59–59.9 MHz range has a formula with a positive slope of +20 dB/MHz.",
+    "difficult": true,
+    "table_id": "t_79",
+    "table_title": "Table 6.6.4.2.4A-5: Medium Range BS and Local Area BS operating band unwanted emission limits for three non-transmitted channels for 100 MHz channel bandwidth for bands n46, n96 and n102",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0260",
+    "original_index": 260
+  },
+  {
+    "question": "What is the difference in the basic limit from ∆f = 0 MHz to ∆f = 40 MHz, assuming Prated,x = 30 dBm and f_offset = 0.05 MHz?",
+    "choices": [
+      "7dB increase",
+      "7dB decrease",
+      "15 dB decrease",
+      "10 dB increase",
+      "4 dB decrease"
+    ],
+    "answer": 1,
+    "explanation": "At ∆f=0 MHz, limit = 30-53 - 0 = -23 dBm. At ∆f=40 MHz, limit = Min(30-60, -25) = -30 dBm. The change is -7 dB (from -23 to -30).",
+    "difficult": true,
+    "table_id": "t_65",
+    "table_title": "Table 6.6.4.2.3-1a: Medium Range BS type 1-C operating band unwanted emission limits for band n104, 31< P rated,x ≤ 38 dBm",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0262",
+    "original_index": 262
+  },
+  {
+    "question": "Which combination of BS channel bandwidth and sub-carrier spacing yields the best reference sensitivity?",
+    "choices": [
+      "3 MHz with 15 kHz spacing",
+      "20 MHz with 15 kHz spacing",
+      "15 MHz with 60 kHz spacing",
+      "100 MHz with 60 kHz spacing",
+      "15 MHz with 30 kHz spacing"
+    ],
+    "answer": 0,
+    "explanation": "The best sensitivity corresponds to the smaller value in dBm, achieved by the configuration with 3 MHz channel bandwidth and 15 kHz sub-carrier spacing.",
+    "difficult": true,
+    "table_id": "t_116",
+    "table_title": "Table 7.2.2-3: NR Local Area BS reference sensitivity levels",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0263",
+    "original_index": 263
+  },
+  {
+    "question": "What percentage of FDD configurations listed in the table have an MSD value greater than 30 dB?",
+    "choices": [
+      "18%",
+      "22.7%",
+      "25%",
+      "30%",
+      "35%"
+    ],
+    "answer": 1,
+    "explanation": "There are 22 FDD configurations in total. Five of them (35.2, 35.2, 37.5, 40.0, 41.8) have MSD values greater than 30 dB. The percentage is (5/22) * 100 ≈ 22.7%.",
+    "difficult": true,
+    "table_id": "t_520",
+    "table_title": "Table 7.3A.5-1b: 2DL/2UL inter-band Reference sensitivity QPSK PREFSENS and uplink/downlink configurations for PC1.5 CA",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0264",
+    "original_index": 264
+  },
+  {
+    "question": "If a signal has an f_offset of 0.1 MHz, what is the corresponding basic limit compared to an f_offset of 0.05 MHz?",
+    "choices": [
+      "The basic limit is 6.5 dB lower at 0.1 MHz than at 0.05 MHz.",
+      "The basic limit is 6.5 dB lower at 0.05 MHz than at 0.1 MHz.",
+      "The basic limit is the same for both frequencies.",
+      "The basic limit is 4.5 dB lower at 0.1 MHz than at 0.05 MHz.",
+      "The basic limit cannot be determined without knowing ∆f."
+    ],
+    "answer": 0,
+    "explanation": "At f_offset = 0.05 MHz, the formula [5dBm - 60 * (0.05 - 0.015)] = 5 - 60*(0.035) = 5 - 2.1 = 2.9 dBm. At f_offset = 0.1 MHz, the formula [2dBm - 160*(0.1 - 0.065)] = 2 - 160*(0.035) = 2 - 5.6 = -3.6 dBm. The difference is -3.6 - 2.9 = -6.5 dB.",
+    "difficult": true,
+    "table_id": "t_62",
+    "table_title": "Table 6.6.4.2.2.2-1a: Regional Wide Area BS operating band unwanted emission limits for 3 MHz channel bandwidth for Category B",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0276",
+    "original_index": 276
+  },
+  {
+    "question": "A UE is scheduled with co-scheduled UEs that have the same DMRS sequence. In one PRB, these UEs use 16QAM, and in another PRB, they use 64QAM. Which index applies to this scenario?",
+    "choices": [
+      "Index 2",
+      "Index 3",
+      "Index 6",
+      "Index 7",
+      "Index 5"
+    ],
+    "answer": 2,
+    "explanation": "Index 6 specifies that in each individual PRB, co-scheduled UEs with the same DMRS sequence use the same modulation scheme. While the modulation varies between PRBs (16QAM in one and 64QAM in another), the condition of consistent modulation within each PRB is satisfied. This scenario is explicitly covered by index 6, as it does not fall under indices 0-5.",
+    "difficult": true,
+    "table_id": "t_265",
+    "table_title": "Table 7.3.1.2.2-12: Co-scheduled UE information",
+    "document_id": "38212-i60",
+    "document_title": "3GPP TS 38.212 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Multiplexing and channel coding (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.212/38212-i60.zip",
+    "question_id": "q_0280",
+    "original_index": 280
+  },
+  {
+    "question": "What percentage of combinations have a higher ΔRIB,c in the first component compared to the second (treating '-' as 0)?",
+    "choices": [
+      "15%",
+      "18%",
+      "25%",
+      "32%",
+      "35%"
+    ],
+    "answer": 1,
+    "explanation": "Out of 33 valid combinations, 6 have the first component > second (e.g., CA_n78_n1-n80: 0.5 > 0.2). This yields 6/33 ≈ 18.2%, rounded to 18%.",
+    "difficult": true,
+    "table_id": "t_534",
+    "table_title": "Table 7.3C.3.2.2-1: ΔRIB,c due to SUL (three bands)",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0281",
+    "original_index": 281
+  },
+  {
+    "question": "Which configuration (RX antenna count) shows the greatest degradation in SNR when moving from 10 MHz to 100 MHz bandwidth, regardless of DM-RS configuration?",
+    "choices": [
+      "2 RX antennas",
+      "4 RX antennas",
+      "8 RX antennas",
+      "All configurations show equal degradation",
+      "Cannot be determined from the table"
+    ],
+    "answer": 0,
+    "explanation": "For 2 RX antennas, SNR is 3.1 dB at 10 MHz (No DM-RS) and 2.8 dB at 100 MHz. The degradation is 3.1 - 2.8 = 0.3 dB. For 2 RX antennas with Additional DM-RS: 2.8 - 2.2 = 0.6 dB degradation. For 4 RX antennas: -1.7 - (-2.1) = 0.4 dB (No DM-RS) and -2.0 - (-2.4) = 0.4 dB (Additional DM-RS). For 8 RX antennas: -5.6 - (-5.5) = 0.1 dB (No DM-RS) and -6.2 - (-6.2) = 0 dB (Additional DM-RS). The maximum degradation is 0.6 dB for 2 RX antennas with Additional DM-RS.",
+    "difficult": true,
+    "table_id": "t_299",
+    "table_title": "Table 8.3.6.2-2: Required SNR for PUCCH format 4 with 30 kHz SCS",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0285",
+    "original_index": 285
+  },
+  {
+    "question": "For which O value does the combination of 'Number of search space sets per slot = 2' and 'M = 1/2' occur the most frequently?",
+    "choices": [
+      "O = 0",
+      "O = X",
+      "O = 5",
+      "O = 5+X",
+      "All O values occur equally"
+    ],
+    "answer": 4,
+    "explanation": "For each O value: O = 0 (Indexes 1, 6), O = X (Indexes 3, 7), O = 5 (Indexes 5, 8), and O = 5+X (Indexes 10, 11) each have exactly two entries where 'Number of search space sets per slot = 2' and 'M = 1/2'. Therefore, all O values occur equally in this combination.",
+    "difficult": true,
+    "table_id": "t_59",
+    "table_title": "Table 13-12A: Parameters for PDCCH monitoring occasions for Type0-PDCCH CSS set - SS/PBCH block and CORESET multiplexing pattern 1 and {SS/PBCH block, PDCCH} SCS {480, 480} kHz or {960, 960} kHz in FR2-2",
+    "document_id": "38213-i60",
+    "document_title": "3GPP TS 38.213 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Physical layer procedures for control (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.213/38213-i60.zip",
+    "question_id": "q_0286",
+    "original_index": 286
+  },
+  {
+    "question": "Which scenario has the highest total number of available configurations (layers + TPMI values) for all applicable maxRank settings?",
+    "choices": [
+      "Transform precoder enabled (maxRank=1)",
+      "Transform precoder disabled, maxRank=2",
+      "Transform precoder disabled, maxRank=3",
+      "All scenarios have the same total configurations",
+      "Transform precoder disabled, maxRank=1"
+    ],
+    "answer": 2,
+    "explanation": "For maxRank=1 (transform precoder enabled), there are 16 configurations (indices 0-15). For maxRank=2, there are 48 configurations (0-47). For maxRank=3, there are 72 configurations (0-71). The reserved ranges are excluded from active configurations, making maxRank=3 the scenario with the highest total.",
+    "difficult": true,
+    "table_id": "t_115",
+    "table_title": "Table 7.3.1.1.2-5E: Precoding information and number of layers, for 8 antenna ports, if transform precoder is enabled or maxRank =1 or 2 or 3 if transform precoder is disabled, CodebookTypeUL=codebook1",
+    "document_id": "38212-i60",
+    "document_title": "3GPP TS 38.212 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Multiplexing and channel coding (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.212/38212-i60.zip",
+    "question_id": "q_0291",
+    "original_index": 291
+  },
+  {
+    "question": "Which cluster exhibits the highest absolute difference between its ZOA (Zenith of Arrival) and AOA (Azimuth of Arrival) values?",
+    "choices": [
+      "Cluster 1",
+      "Cluster 2",
+      "Cluster 3",
+      "Cluster 4",
+      "All clusters show the same difference"
+    ],
+    "answer": 3,
+    "explanation": "The absolute difference between ZOA and AOA is calculated as |ZOA - AOA|. For Cluster 1: |42.2 - (-174.6)| = 216.8°; Cluster 2: |63.4 - 144.9| = 81.5°; Cluster 3: |89.7 - (-119.8)| = 209.5°; Cluster 4: |174.1 - (-88.8)| = 262.9°. Cluster 4 has the largest difference.",
+    "difficult": true,
+    "table_id": "t_49",
+    "table_title": "Table 6.9.1-2: NTN-CDL-B at elevation \\(_{}\\)",
+    "document_id": "38811-f40",
+    "document_title": "3GPP TR 38.811. 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; Study on New Radio (NR) to support non-terrestrial networks",
+    "document_url": "https://www.3gpp.org/ftp//Specs/archive/38_series/38.811/38811-f40.zip",
+    "question_id": "q_0299",
+    "original_index": 299
+  },
+  {
+    "question": "Which of the following ranges of j values has the highest average G(j) value?",
+    "choices": [
+      "j = 0–3",
+      "j = 4–7",
+      "j = 8–11",
+      "j = 12–15",
+      "j = 16–19"
+    ],
+    "answer": 0,
+    "explanation": "The G(j) values for j = 0–3 are [16, 23, 18, 17], with an average of (16 + 23 + 18 + 17)/4 = 18.5. For other ranges: j = 4–7 averages 13.5, j = 8–11 averages 9, j = 12–15 averages 2.5, and j = 16–19 averages 11.25. Thus, j = 0–3 has the highest average.",
+    "difficult": true,
+    "table_id": "t_88",
+    "table_title": "Table 7.1.1-1: Value of PBCH payload interleaver pattern \\(\\mathbf{G(j)}\\)",
+    "document_id": "38212-i60",
+    "document_title": "3GPP TS 38.212 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Multiplexing and channel coding (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.212/38212-i60.zip",
+    "question_id": "q_0302",
+    "original_index": 302
+  },
+  {
+    "question": "Considering the 'if reported' conditions in the table, which resource group has the highest number of mandatory fields that must always be included in the report?",
+    "choices": [
+      "1st resource group",
+      "2nd resource group",
+      "3rd resource group",
+      "4th resource group",
+      "All groups have the same number of mandatory fields"
+    ],
+    "answer": 0,
+    "explanation": "The 1st resource group's CRI/SSBRI entries (#1 and #2) lack 'if reported' qualifiers, making them mandatory. Subsequent groups' CRI/SSBRI entries are conditional. This requires analyzing the presence of 'if reported' in the table to determine mandatory vs. optional fields.",
+    "difficult": true,
+    "table_id": "t_35",
+    "table_title": "Table 6.3.1.1.2-8B: Mapping order of CSI fields of one report for group-based CRI/RSRP or SSBRI/RSRP reporting",
+    "document_id": "38212-i60",
+    "document_title": "3GPP TS 38.212 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Multiplexing and channel coding (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.212/38212-i60.zip",
+    "question_id": "q_0303",
+    "original_index": 303
+  },
+  {
+    "question": "Which u value has the highest sum of φ(0) and φ(3)?",
+    "choices": [
+      "u=3",
+      "u=13",
+      "u=22",
+      "u=27",
+      "All of the above"
+    ],
+    "answer": 4,
+    "explanation": "For u=3, φ(0)=1 and φ(3)=3, summing to 4. Similarly, u=13, u=22, u=27, and u=28 also sum to 4.",
+    "difficult": true,
+    "table_id": "t_06",
+    "table_title": "Table 5.2.2.2-1: Definition of \\(\\mathbf{\\phi(n)}\\) for \\(\\mathbf{M}_{\\text{ZC}}\\mathbf{= 6}\\) .",
+    "document_id": "38211-i60",
+    "document_title": "3GPP TS 38.211 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Physical channels and modulation (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.211/38211-i60.zip",
+    "question_id": "q_0310",
+    "original_index": 310
+  },
+  {
+    "question": "Which NR band has the greatest difference between its maximum and minimum channel bandwidths across all its configurations?",
+    "choices": [
+      "n83",
+      "n98",
+      "n84",
+      "n41",
+      "n95"
+    ],
+    "answer": 3,
+    "explanation": "NR band n41 has a maximum channel bandwidth of 100 MHz and a minimum of 10 MHz, resulting in a difference of 90 MHz.",
+    "difficult": true,
+    "table_id": "t_83",
+    "table_title": "Table 5.5C-5: Supported channel bandwidths per SUL band combination with inter-band CA (two SUL cells)",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0312",
+    "original_index": 312
+  },
+  {
+    "question": "Which modulation type shows the largest increase in the outer limit of A6 (dB) when switching from DFT-s-OFDM to CP-OFDM?",
+    "choices": [
+      "256 QAM",
+      "64 QAM",
+      "16 QAM",
+      "QPSK",
+      "Pi/2 BPSK"
+    ],
+    "answer": 3,
+    "explanation": "For QPSK, the outer limit of A6 increases from ≤3.5 dB in DFT-s-OFDM to ≤5.0 dB in CP-OFDM, a 1.5 dB increase. For 16 QAM and 64 QAM, the increase is 1.0 dB (from ≤4.0 dB to ≤5.0 dB). 256 QAM in DFT-s-OFDM has no data for A6, so it is excluded. Pi/2 BPSK is only in DFT-s-OFDM. Thus, QPSK has the largest increase.",
+    "difficult": true,
+    "table_id": "t_144",
+    "table_title": "Table 6.2.3.19-6: A-MPR for NS_50 (Power Class 1.5)",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0319",
+    "original_index": 319
+  },
+  {
+    "question": "For the FRC G-FR1-A3-34A, which propagation scenario requires a higher SNR to achieve 70% throughput?",
+    "choices": [
+      "HST Scenario 1-NR500",
+      "HST Scenario 3-NR500",
+      "Both scenarios require the same SNR",
+      "HST Scenario 1-NR500",
+      "HST Scenario 3-NR500"
+    ],
+    "answer": 4,
+    "explanation": "Under G-FR1-A3-34A, HST Scenario 3-NR500 requires an SNR of -0.5 dB.",
+    "difficult": true,
+    "table_id": "t_214",
+    "table_title": "Table 8.2.4.2-8: Minimum requirements for PUSCH, Type A, 10 MHz channel bandwidth, 30 kHz SCS, 500km/h",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0325",
+    "original_index": 325
+  },
+  {
+    "question": "Which combination of RBs and symbols has the greatest number of unique offset values?",
+    "choices": [
+      "24 RBs with 2 symbols",
+      "48 RBs with 1 symbol",
+      "48 RBs with 2 symbols",
+      "48 RBs with 3 symbols",
+      "All have the same number of unique offset values"
+    ],
+    "answer": 0,
+    "explanation": "For 24 RBs with 2 symbols (indices 0-3), offsets are 5, 6, 7, 8 (4 unique values). For 24 RBs with 3 symbols (indices 4-7), same offsets. For 48 RBs, all combinations have only 2 unique offsets (18, 20). Thus, 24 RBs with 2 symbols has the most unique offsets.",
+    "difficult": true,
+    "table_id": "t_46",
+    "table_title": "Table 13-2: Set of resource blocks and slot symbols of CORESET for Type0-PDCCH search space set when {SS/PBCH block, PDCCH} SCS is {15, 30} kHz for frequency bands with minimum channel bandwidth 5 MHz or 10 MHz",
+    "document_id": "38213-i60",
+    "document_title": "3GPP TS 38.213 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Physical layer procedures for control (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.213/38213-i60.zip",
+    "question_id": "q_0335",
+    "original_index": 335
+  },
+  {
+    "question": "At which bit field index does the transition from 2 layers to 3 layers occur for all three maxRank values (4, 5, and 6)?",
+    "choices": [
+      "47",
+      "48",
+      "72",
+      "96",
+      "104"
+    ],
+    "answer": 1,
+    "explanation": "Index 48 marks the transition from 2 layers to 3 layers for all maxRank values (4, 5, and 6). For example, index 47 is 2 layers: TPMI=31, and index 48 is 3 layers: TPMI=0 across all maxRank configurations.",
+    "difficult": true,
+    "table_id": "t_114",
+    "table_title": "Table 7.3.1.1.2-5D: Precoding information and number of layers, for 8 antenna ports, if transform precoder is disabled, maxRank = 4, 5 or 6, CodebookTypeUL=codebook1",
+    "document_id": "38212-i60",
+    "document_title": "3GPP TS 38.212 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Multiplexing and channel coding (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.212/38212-i60.zip",
+    "question_id": "q_0347",
+    "original_index": 347
+  },
+  {
+    "question": "For which SCS value does the minimum guardband show the largest percentage decrease when the UE channel bandwidth increases from 30 MHz to 35 MHz?",
+    "choices": [
+      "15 kHz",
+      "30 kHz",
+      "60 kHz",
+      "All SCS values show an increase",
+      "No SCS supports 35 MHz"
+    ],
+    "answer": 0,
+    "explanation": "For SCS = 30 kHz, the guardband decreases from 945 kHz (30 MHz) to 925 kHz (35 MHz), a 20 kHz drop. For SCS = 15 kHz, the guardband increases from 592.5 kHz to 572.5 kHz (a 20 kHz decrease, but the question focuses on 'most significant' in absolute terms). The largest percentage decrease is experienced by SCS = 15 kHz, 20Hz / 592.5Hz = 3.38%.",
+    "difficult": true,
+    "table_id": "t_23",
+    "table_title": "Table 5.3.3-1: Minimum guardband for each UE channel bandwidth and SCS (kHz)",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0348",
+    "original_index": 348
+  },
+  {
+    "question": "What percentage of all A-MPR limits specified in the table for 256QAM are ≤15 dB? (Round to the nearest whole number)",
+    "choices": [
+      "18%",
+      "29%",
+      "35%",
+      "63%",
+      "71%"
+    ],
+    "answer": 1,
+    "explanation": "There are 42 256QAM A-MPR limits in the table. Of these, the values ≤15 dB are 12. 12/42 ≈ 28.6%, which rounds to 29%.",
+    "difficult": true,
+    "table_id": "t_249",
+    "table_title": "Table 6.2E.3.2-2a: PC2 A-MPR for PSCCH/PSSCH by NS_33 (at Fc=5860MHz, and 5920MHz)",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0354",
+    "original_index": 354
+  },
+  {
+    "question": "Which consecutive taps exhibit the highest increase in power?",
+    "choices": [
+      "Tap 10 to Tap 11",
+      "Tap 1 to Tap 2",
+      "Tap 13 to Tap 15",
+      "Tap 21 to Tap 22",
+      "Tap 9 to Tap 10"
+    ],
+    "answer": 1,
+    "explanation": "The power increases from -13.4 dB (Tap 1) to 0 dB (Tap 2), a +13.4 dB gain. This is the largest increase between consecutive taps in the table.",
+    "difficult": true,
+    "table_id": "t_45",
+    "table_title": "Table 7.7.2-1: TDL-A",
+    "document_id": "38901-i00",
+    "document_title": "3GPP TR 38.901 V18.0.0 (2024-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; Study on channel model for frequencies from 0.5 to 100 GHz (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-i00.zip",
+    "question_id": "q_0360",
+    "original_index": 360
+  },
+  {
+    "question": "Which BS channel bandwidth shows the largest absolute difference between the frequency offset of CW and the DFT-s-OFDM NR signal in the same row?",
+    "choices": [
+      "100 MHz",
+      "80 MHz",
+      "70 MHz",
+      "60 MHz",
+      "40 MHz"
+    ],
+    "answer": 4,
+    "explanation": "For 40 MHz, the CW offset is ±355 kHz and the DFT-s-OFDM offset is ±2710 kHz, yielding a difference of 2455 kHz. This is the largest difference compared to other bandwidths.",
+    "difficult": true,
+    "table_id": "t_159",
+    "table_title": "Table 7.7.2-4: Interfering signals for narrowband intermodulation requirement in FR1",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0364",
+    "original_index": 364
+  },
+  {
+    "question": "What is the average normalized delay for all taps with power levels below -22 dB?",
+    "choices": [
+      "5.28",
+      "4.15",
+      "6.30",
+      "3.85",
+      "7.02"
+    ],
+    "answer": 0,
+    "explanation": "Taps with power below -22 dB include Taps 1 (Rayleigh), 5, 6, 9, 10, 11, 13, and 14. Their normalized delays are 0, 0.5440, 0.7112, 1.9589, 2.6426, 3.7136, 12.0034, and 20.6519. The sum of these delays is 42.2256, and the average is 42.2256 / 8 = 5.2782, which rounds to 5.28.",
+    "difficult": true,
+    "table_id": "t_49",
+    "table_title": "Table 7.7.2-5: TDL-E.",
+    "document_id": "38901-i00",
+    "document_title": "3GPP TR 38.901 V18.0.0 (2024-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; Study on channel model for frequencies from 0.5 to 100 GHz (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-i00.zip",
+    "question_id": "q_0365",
+    "original_index": 365
+  },
+  {
+    "question": "Which reference channel has a code block size including CRC that is exactly 16 bits greater than its payload size?",
+    "choices": [
+      "G-FR2-A1-1",
+      "G-FR2-A1-3",
+      "G-FR2-A1-6",
+      "G-FR2-A1-7",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "The code block size including CRC is calculated as payload size + transport block CRC. For G-FR2-A1-7, the code block size (2872) minus payload size (2856) equals 16, matching its transport block CRC of 16 bits. Other options have a 24-bit CRC (e.g., G-FR2-A1-1).",
+    "difficult": true,
+    "table_id": "t_512",
+    "table_title": "Table A.1-2: FRC parameters for FR2 OTA reference sensitivity level, OTA ACS, OTA in-band blocking, OTA out-of-band blocking, OTA receiver intermodulation and OTA in-channel selectivity",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0368",
+    "original_index": 368
+  },
+  {
+    "question": "What is the average DMRS port value for all configurations with 2 DMRS CDM groups without data?",
+    "choices": [
+      "6.83",
+      "5.75",
+      "7.25",
+      "6.50",
+      "7.00"
+    ],
+    "answer": 0,
+    "explanation": "24 entries with 2 CDM groups have a total DMRS port sum of 164. 164/24 ≈ 6.83.",
+    "difficult": true,
+    "table_id": "t_208",
+    "table_title": "Table 7.3.1.1.2-46: Antenna port(s), transform precoder is disabled, dmrs-Type =1, dmrs-TypeEnh is configured, maxLength =2, rank = 1",
+    "document_id": "38212-i60",
+    "document_title": "3GPP TS 38.212 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Multiplexing and channel coding (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.212/38212-i60.zip",
+    "question_id": "q_0369",
+    "original_index": 369
+  },
+  {
+    "question": "Which combination has the highest average ΔRIB,c value when excluding hyphens (treated as 0)?",
+    "choices": [
+      "CA_n1-n3-n28-n41-n77",
+      "CA_n2-n12-n30-n66-n77",
+      "CA_n1-n3-n28-n77-n79",
+      "CA_n1-n3-n20-n41-n71",
+      "CA_n3-n20-n41-n71-n78"
+    ],
+    "answer": 1,
+    "explanation": "The combination CA_n2-n12-n30-n66-n77 has all five bands with ΔRIB,c values of 0.2, 0.5, 0.5, 0.5, and 0.5, resulting in an average of 0.44. This is the highest average among the options.",
+    "difficult": true,
+    "table_id": "t_506",
+    "table_title": "Table 7.3A.3.2.5-1: ΔRIB,c due to CA (five bands)",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0377",
+    "original_index": 377
+  },
+  {
+    "question": "Which pair of band combinations has identical ΔT_IB,c values for both their first and third component bands?",
+    "choices": [
+      "CA_n28-n79_n41-n83 and CA_n41A-n95A_n79A-n98A",
+      "CA_n1-n3_n78-n80 and CA_n1-n3_n78-n84",
+      "CA_n41A-n95A_n79A-n98A and CA_n41A-n83A_n79A-n98A",
+      "CA_n41A-n98A_n79A-n95A and CA_n41A-n83A_n79A-n95A",
+      "CA_n41A-n83A_n79A-n98A and CA_n1-n3_n78-n84"
+    ],
+    "answer": 1,
+    "explanation": "Compare the first (column 2) and third (column 4) ΔT_IB,c values for each pair. CA_n1-n3_n78-n80 and CA_n1-n3_n78-n84 both have [0.6 (first), 0.8 (third)], making their values identical. Other options show mismatches in at least one of the two positions.",
+    "difficult": true,
+    "table_id": "t_209",
+    "table_title": "Table 6.2C.2-3: ΔT IB,c for SUL band combination (Four bands)",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0378",
+    "original_index": 378
+  },
+  {
+    "question": "What is the maximum number of A-MPR regions defined for a single carrier frequency range within the 5 MHz channel bandwidth?",
+    "choices": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "The carrier frequency range 779.5 ≤ Fc < 782 for 5 MHz has six distinct A-MPR regions (A1, A2, A3, A4, A5, A5). This is the highest count for any 5 MHz carrier frequency range, requiring a detailed count of regions across all rows for this bandwidth.",
+    "difficult": true,
+    "table_id": "t_168",
+    "table_title": "Table 6.2.3.29-3: A-MPR regions for NS_07 (Power class 2)",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0385",
+    "original_index": 385
+  },
+  {
+    "question": "Which of the following statements about the $\\begin{bmatrix} \\mathbf{w}_{\\text{f}}\\mathbf{(0)} & \\mathbf{\\ldots} & \\mathbf{w}_{\\text{f}}\\mathbf{(3)} \\end{bmatrix}$ sequences is true across all $\\mathbf{\\lambda}$ and $\\mathbf{\\Delta}$ combinations?",
+    "choices": [
+      "The sequence $\\begin{bmatrix} +1 & +1 & +1 & +1 \\end{bmatrix}$ appears in exactly 4 rows.",
+      "The sequence $\\begin{bmatrix} +1 & -1 & +1 & -1 \\end{bmatrix}$ appears in 4 rows.",
+      "The sequence $\\begin{bmatrix} +1 & +j & -1 & -j \\end{bmatrix}$ appears in 4 rows.",
+      "The sequence $\\begin{bmatrix} +1 & -j & -1 & +j \\end{bmatrix}$ appears in 4 rows.",
+      "All of the above"
+    ],
+    "answer": 4,
+    "explanation": "All options are correct: (A) The sequence $\\begin{bmatrix} +1 & +1 & +1 & +1 \\end{bmatrix}$ appears in rows 0,2,4,6 (4 rows). (B) The alternating sequence appears in rows 1,3,5,7 (4 rows). (C) The complex sequence appears in rows 8,10,12,14. (D) The $\\begin{bmatrix} +1 & -j & -1 & +j \\end{bmatrix}$ sequence appears in rows 9,11,13,15.",
+    "difficult": true,
+    "table_id": "t_85",
+    "table_title": "Table 6.4.1.1.3-1: Parameters for PUSCH DM-RS configuration type 1.",
+    "document_id": "38211-i60",
+    "document_title": "3GPP TS 38.211 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Physical channels and modulation (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.211/38211-i60.zip",
+    "question_id": "q_0407",
+    "original_index": 407
+  },
+  {
+    "question": "How many more usable bit field configurations does maxRank = 6 have compared to maxRank = 5?",
+    "choices": [
+      "8",
+      "16",
+      "24",
+      "32",
+      "40"
+    ],
+    "answer": 0,
+    "explanation": "maxRank = 5 reserves 24 indices (104-127), leaving 104 usable. maxRank = 6 reserves 16 indices (112-127), leaving 112 usable. The difference is 112 - 104 = 8 additional configurations for maxRank = 6.",
+    "difficult": true,
+    "table_id": "t_114",
+    "table_title": "Table 7.3.1.1.2-5D: Precoding information and number of layers, for 8 antenna ports, if transform precoder is disabled, maxRank = 4, 5 or 6, CodebookTypeUL=codebook1",
+    "document_id": "38212-i60",
+    "document_title": "3GPP TS 38.212 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Multiplexing and channel coding (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.212/38212-i60.zip",
+    "question_id": "q_0414",
+    "original_index": 414
+  },
+  {
+    "question": "Which of the following parameters has the same correlation distance in the horizontal plane for both LOS and NLOS conditions, but is NOT explicitly mentioned to have the same mean (μ_lgX) or standard deviation (σ_lgX)?",
+    "choices": [
+      "ZSA",
+      "SF",
+      "K",
+      "DS",
+      "XPR"
+    ],
+    "answer": 1,
+    "explanation": "Shadow fading (SF) has the same correlation distance (10 m) for both conditions, but its mean (μ_SF) is not provided (only σ_SF is mentioned as part of path loss models). Parameters like DS, ZSA, and K have varying means or are N/A in NLOS. XPR has differing means (12 vs 11 dB). This makes SF the correct answer.",
+    "difficult": true,
+    "table_id": "t_23",
+    "table_title": "Table 7.5-6: Part-3: Channel model parameters for InF",
+    "document_id": "38901-i00",
+    "document_title": "3GPP TR 38.901 V18.0.0 (2024-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; Study on channel model for frequencies from 0.5 to 100 GHz (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-i00.zip",
+    "question_id": "q_0415",
+    "original_index": 415
+  },
+  {
+    "question": "Which of the following statements is true regarding the relationship between SCS and channel bandwidth support for the bands n46, n96, and n102?",
+    "choices": [
+      "Higher SCS values always allow higher maximum channel bandwidths.",
+      "The 60 MHz channel bandwidth is supported by all SCS values across all bands.",
+      "The 80 MHz channel bandwidth is supported only by SCS values of 30 kHz and 60 kHz.",
+      "All of the above.",
+      "None of the above."
+    ],
+    "answer": 2,
+    "explanation": "The maximum bandwidth for 30 and 60 kHz SCS is the same (100 MHz). 60 MHz is not supported by 15 kHz SCS. 80 MHz is supported at 30 and 60 kHz SCS, not 15.",
+    "difficult": true,
+    "table_id": "t_32",
+    "table_title": "Table 5.3E.1F-1: NR SL-U channel bandwidth",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0428",
+    "original_index": 428
+  },
+  {
+    "question": "Which scenario has the highest ratio of the value of $i_2$ in codebookMode=2 to the value of $i_2$ in codebookMode=1?",
+    "choices": [
+      "Rank=1 with 4 CSI-RS ports and $N_2 =2$",
+      "Rank=2 with 8 CSI-RS ports and $N_2 = 2$",
+      "Rank=3 with 4 CSI-RS ports",
+      "Rank=4 with 12 CSI-RS ports",
+      "Rank=5"
+    ],
+    "answer": 1,
+    "explanation": "For Rank=2 with >4 CSI-RS ports and $N_2 > 1$, codebookMode=1 has $i_2 = 1$ and codebookMode=2 has $i_2 = 3$, yielding a ratio of 3. This is the highest ratio among the options.",
+    "difficult": true,
+    "table_id": "t_22",
+    "table_title": "Table 6.3.1.1.2-1: PMI of codebookType=typeI-SinglePanel",
+    "document_id": "38212-i60",
+    "document_title": "3GPP TS 38.212 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Multiplexing and channel coding (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.212/38212-i60.zip",
+    "question_id": "q_0432",
+    "original_index": 432
+  },
+  {
+    "question": "Which TPMI index range contains the most vectors with a magnitude of 1?",
+    "choices": [
+      "0 – 7",
+      "8 – 15",
+      "16 – 23",
+      "24 – 27",
+      "All ranges have the same number"
+    ],
+    "answer": 2,
+    "explanation": "The 16–23 range includes all eight vectors with a magnitude of 1 (calculated as $\\frac{\\sqrt{1^2 + 1^2 + 1^2 + 1^2}}{2} = 1$). The 8–15 and 24–27 ranges each include four such vectors, while the 0–7 range has none.",
+    "difficult": true,
+    "table_id": "t_19",
+    "table_title": "Table 6.3.1.5-2: Precoding matrix \\(\\mathbf{W}\\) for single-layer transmission using four antenna ports with transform precoding enabled.",
+    "document_id": "38211-i60",
+    "document_title": "3GPP TS 38.211 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Physical channels and modulation (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.211/38211-i60.zip",
+    "question_id": "q_0449",
+    "original_index": 449
+  },
+  {
+    "question": "Which modulation under DFT-s-OFDM has the highest percentage increase in MPR from Full to Partial RB allocation?",
+    "choices": [
+      "Pi/2 BPSK",
+      "16 QAM",
+      "64 QAM",
+      "256 QAM",
+      "All above modulations have the same percentage increase."
+    ],
+    "answer": 0,
+    "explanation": "Pi/2 BPSK under DFT-s-OFDM increases from 1.5 dB (Full) to 2.5 dB (Partial), a 66.67% increase.",
+    "difficult": true,
+    "table_id": "t_307",
+    "table_title": "Table 6.2F.2-1: Maximum power reduction (MPR) for shared spectrum access UE power class 5",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0452",
+    "original_index": 452
+  },
+  {
+    "question": "Which of the following statements accurately describes the relationship between the total number of bits per slot without PT-RS and the parameters of subcarrier spacing and allocated resource blocks?",
+    "choices": [
+      "It is directly proportional to the allocated resource blocks.",
+      "It is directly proportional to the subcarrier spacing.",
+      "It is directly proportional to the product of subcarrier spacing and allocated resource blocks.",
+      "It is inversely proportional to the allocated resource blocks.",
+      "It is inversely proportional to the subcarrier spacing."
+    ],
+    "answer": 0,
+    "explanation": "The total number of bits per slot without PT-RS scales with the allocated resource blocks.",
+    "difficult": true,
+    "table_id": "t_562",
+    "table_title": "Table A.7-1: FRC parameters for FR2-1 PUSCH performance requirements, transform precoding disabled, Additional DM-RS position = pos0 and 2 transmission layers (16QAM, R=434/1024)",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0453",
+    "original_index": 453
+  },
+  {
+    "question": "Considering Note 2, which applies to bandwidths from 15 MHz onwards, what is the average frequency offset for CW entries in these bandwidths?",
+    "choices": [
+      "354 kHz",
+      "364 kHz",
+      "374 kHz",
+      "384 kHz",
+      "394 kHz"
+    ],
+    "answer": 2,
+    "explanation": "Summing the CW offsets for 15-100 MHz (excluding 3-10 MHz): 380 + 390 + 325 + 335 + 345 + 355 + 365 + 375 + 395 + 415 + 435 + 365 + 385 = 4865. Divided by 13 entries: 4865 / 13 ≈ 374.23 kHz.",
+    "difficult": true,
+    "table_id": "t_159",
+    "table_title": "Table 7.7.2-4: Interfering signals for narrowband intermodulation requirement in FR1",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0458",
+    "original_index": 458
+  },
+  {
+    "question": "What percentage of clusters with a normalized delay greater than 1 have a power level less than -20 dB?",
+    "choices": [
+      "75%",
+      "80%",
+      "85%",
+      "88%",
+      "90%"
+    ],
+    "answer": 3,
+    "explanation": "There are 10 clusters with normalized delay >1. Of these, 9 have power < -20 dB (Clusters 4, 6–13). The percentage is 9/10 = 90%.",
+    "difficult": true,
+    "table_id": "t_43",
+    "table_title": "Table 7.7.1-4: CDL-D.",
+    "document_id": "38901-i00",
+    "document_title": "3GPP TR 38.901 V18.0.0 (2024-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; Study on channel model for frequencies from 0.5 to 100 GHz (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-i00.zip",
+    "question_id": "q_0465",
+    "original_index": 465
+  },
+  {
+    "question": "For the 60 MHz channel bandwidth, what is the percentage increase in maximum transmission bandwidth when the Subcarrier Spacing (SCS) is reduced from 60 kHz to 30 kHz?",
+    "choices": [
+      "8%",
+      "10.00%",
+      "14.00%",
+      "22.22%",
+      "25.00%"
+    ],
+    "answer": 0,
+    "explanation": "At 60 MHz channel bandwidth, the maximum transmission bandwidth is 54.00 MHz at SCS = 60 kHz and 58.32 MHz at SCS = 30 kHz. The increase is 58.32 - 54.00 = 4.32 MHz. The percentage increase relative to the original value (54.00 MHz) is (4.32 / 54.00) * 100 = 8.00%.",
+    "difficult": true,
+    "table_id": "t_395",
+    "table_title": "Table 6.5.2.3.2-2: transmission bandwidth determining the NS_04 SEM for DFT-S-OFDM",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0473",
+    "original_index": 473
+  },
+  {
+    "question": "What is the average SNR difference between configurations with PT-RS enabled and disabled across all entries in the table?",
+    "choices": [
+      "3.8 dB",
+      "4.4 dB",
+      "5.4 dB",
+      "6.2 dB",
+      "2.9 dB"
+    ],
+    "answer": 2,
+    "explanation": "To calculate the average SNR difference, first sum all SNR values for PT-RS 'Yes' (11.6 + 10.9 + 13.7 + 13.2 + 20.0 + 19.7 + 14.2 + 13.9 = 117.2 dB) and divide by 8 entries (14.65 dB average). For PT-RS 'No', sum all SNR values (-1.8 -2.1 + 10.9 + 10.5 + 13.1 + 13.0 + 19.3 + 18.9 + 1.4 + 1.3 + 13.6 + 13.1 = 111.2 dB) and divide by 12 entries (9.27 dB average). The difference is 14.65 - 9.27 = 5.38 dB, which rounds to 5.4 dB.",
+    "difficult": true,
+    "table_id": "t_416",
+    "table_title": "Table 11.2.2.1.2-3: Minimum requirements for PUSCH with 70% of maximum throughput, 50 MHz channel bandwidth, 120 kHz SCS in FR2-1",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0478",
+    "original_index": 478
+  },
+  {
+    "question": "Which channel bandwidth has the most overlapping conditions for A-MPR A4 across different RB<sub>start</sub>*12*SCS ranges?",
+    "choices": [
+      "15 MHz",
+      "30 MHz",
+      "20 MHz",
+      "35 MHz",
+      "40 MHz"
+    ],
+    "answer": 1,
+    "explanation": "30 MHz has two distinct A4 conditions: one for RB<sub>start</sub>*12*SCS ≤ 1.8 and another for >10.8.",
+    "difficult": true,
+    "table_id": "t_141",
+    "table_title": "Table 6.2.3.19-3: A-MPR regions for NS_50 (Power Class 2)",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0487",
+    "original_index": 487
+  },
+  {
+    "question": "What is the ratio of values with 2 front-load symbols to those with 1, excluding reserved entries?",
+    "choices": [
+      "11:5",
+      "11:6",
+      "10:6",
+      "9:7",
+      "12:4"
+    ],
+    "answer": 1,
+    "explanation": "Of the 16 non-reserved values (0-16), 11 have 2 front-load symbols and 5 have 1 (excluding value 6, which has 1 CDM group). This results in a 11:6 ratio.",
+    "difficult": true,
+    "table_id": "t_211",
+    "table_title": "Table 7.3.1.1.2-48A: Antenna port(s), transform precoder is disabled, dmrs-Type =1, multipanelSchemeSDM is configured, dmrs-TypeEnh is configured, maxLength =2, rank = 3",
+    "document_id": "38212-i60",
+    "document_title": "3GPP TS 38.212 V18.6.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Multiplexing and channel coding (Release 18)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.212/38212-i60.zip",
+    "question_id": "q_0493",
+    "original_index": 493
+  },
+  {
+    "question": "What percentage of the N_REF values in the 40 MHz channel bandwidth are not present in the 20 MHz channel bandwidth?",
+    "choices": [
+      "95%",
+      "98%",
+      "100%",
+      "92%",
+      "89%"
+    ],
+    "answer": 2,
+    "explanation": "The 40 MHz N_REF values (e.g., 797668, 800332) do not overlap with any values in the 20 MHz list. Since all 29 N_REF values in 40 MHz are unique to this bandwidth, the percentage is 100%. Therefore, the correct answer is **C**.",
+    "difficult": true,
+    "table_id": "t_40",
+    "table_title": "Table 5.4.2.3-3: Allowed N REF (NR-ARFCN) for operation in Band n96",
+    "document_id": "38101-1-j10",
+    "document_title": "3GPP TS 38.101 V19.1.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-j10.zip",
+    "question_id": "q_0496",
+    "original_index": 496
+  },
+  {
+    "question": "For subcarrier spacing of 15 kHz, what is the average rate of change in interfering signal power (dBm) per MHz increase in bandwidth from 3 MHz to 50 MHz?",
+    "choices": [
+      "+0.25 dB/MHz",
+      "-0.25 dB/MHz",
+      "+0.27 dB/MHz",
+      "-0.27 dB/MHz",
+      "+0.32 dB/MHz"
+    ],
+    "answer": 2,
+    "explanation": "For 15 kHz subcarrier spacing, the interfering signal power increases (becomes less negative) from -76.7 dBm at 3 MHz to -64.1 dBm at 50 MHz. The total change is 12.6 dB over 47 MHz (50–3), resulting in an average rate of +0.268 dB/MHz. The closest option is +0.27 dB/MHz.",
+    "difficult": true,
+    "table_id": "t_128",
+    "table_title": "Table 7.3.2-3: Local Area BS dynamic range",
+    "document_id": "38104-j00",
+    "document_title": "3GPP TS 38.104 V19.0.0 (2025-03). 3rd Generation Partnership Project; Technical Specification Group Radio Access Network; NR; Base Station (BS) radio transmission and reception (Release 19)",
+    "document_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.104/38104-j00.zip",
+    "question_id": "q_0497",
+    "original_index": 497
+  }
+]
